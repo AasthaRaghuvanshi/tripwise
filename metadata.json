@@ -1,0 +1,6 @@
+{
+  "name": "TripWise - AI Budget Planner",
+  "description": "AI-powered budget travel planner crafting day-by-day itineraries, smart cost optimization, and real-time multi-currency tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
